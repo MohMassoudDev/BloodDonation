@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif, Arial, Helvetica, sans-serif;
+}
+.print_form .title_page {
+    text-align: center;
+    font-weight: 500;
+    
+}
+
+.print_form .title_page h5, span {
+    margin: 0;
+    font-size: large;
+    font-weight: 500;
+}
+
+.print_form .body_page .id {
+    margin-top: 0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.print_form .body_page .id img {
+    width: 100px;
+    height: 100px;
+    position: relative;
+}
+
+.print_form .body_page .id span {
+    align-self: center;
+}
+
+.print_form .body_page .donor_information {
+    display: flex;
+}
+
+.print_form .body_page .donor_information h5, p {
+    margin: 10px;
+}

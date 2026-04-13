@@ -1,0 +1,160 @@
+.title_page {
+    display: block;
+    margin-top: 10%;
+}
+
+@media (max-width: 768px) {
+ 
+    .title_page {
+        margin-top: 15%;
+    }
+
+}
+
+@media (max-width: 425px) {
+ 
+    .title_page {
+        margin-top: 20%;
+    }
+
+}
+
+.title_page p {
+    font-size: x-large;
+    color: rgb(58, 58, 58);
+}
+
+.title_page p a {
+    text-decoration: none;
+}
+
+.setting {
+    display: inline;
+    padding: 15px;
+    margin: 15px;
+
+}
+
+.setting h5 {
+    color: rgb(58, 58, 58);
+}
+
+.setting h6 {
+    margin: 10px;
+    padding: 10px;
+    color: #121212;
+    border: 1px solid #eee;
+    border-radius: 5px;
+}
+
+.setting span {
+    margin: 10px;
+    font-size: x-large;
+    font-weight: 500;
+    color: rgb(23, 78, 124);
+}
+
+.setting button {
+    width: 100px;
+    height: 40px;
+    margin: 5px;
+    border: 0px;
+    background-color: rgb(23, 78, 124);
+    transition: 0.5s;
+}
+
+.setting button:hover {
+    border: 0px;
+    background-color: rgb(23, 78, 124);
+    font-weight: 500;
+    font-size: large;
+}
+
+.setting .form_names,
+.setting .form_password,
+.setting .form_phone {
+    display: none;
+}
+
+.setting .form_names .input_name,
+.setting .form_address .input_address,
+.setting .form_password .input_pass,
+.setting .form_phone .input_phone{
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+.setting .form_names .input_name:hover,
+.setting .form_address .input_address:hover,
+.setting .form_password .input_pass:hover,
+.setting .form_phone .input_phone:hover{
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px #eee;
+
+}
+
+.setting .form_names button,
+.setting .form_address button,
+.setting .form_password button,
+.setting .form_phone button  {
+    width: max-content;
+    height: 40px;
+    border: 0px;
+    background-color: rgb(23, 78, 124);
+    transition: 0.5s;
+
+}
+
+.setting .form_state,
+.setting .form_city,
+.setting .form_address {
+    display: none;
+}
+
+.setting .form_state select,
+ .setting .form_city .select {
+    margin: 10px;
+    padding: 8px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    color: #555;
+    font-weight: 500;
+    transition: 0.5s;
+}
+
+.setting .form_state select:hover,
+ .setting .form_city select:hover {
+    cursor: pointer;
+    box-shadow: 0px 0px 10px #eee;
+}
+
+.setting .form_state select option,
+.setting .form_city select option {
+    padding: 5px;
+    font-weight: 500;
+    color: #555;
+}
+
+.setting .form_state button,
+ .setting .form_city button,
+ .setting .form_phone button {
+    width: max-content;
+    height: 40px;
+    margin: 15px;
+    border: 0px;
+    background-color: rgb(23, 78, 124);
+    transition: 0.5s;
+}
+
+.setting .form_state button:hover,
+ .setting .form_city button:hover,
+ .setting .form_phone button:hover {
+    font-size: large;
+    font-weight: 500;
+}

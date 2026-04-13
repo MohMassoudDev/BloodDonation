@@ -1,0 +1,137 @@
+.title_page {
+    margin-top: 10%;
+}
+
+@media (max-width: 768px) {
+ 
+    .title_page {
+        margin-top: 15%;
+    }
+
+}
+
+@media (max-width: 425px) {
+ 
+    .title_page {
+        margin-top: 20%;
+    }
+
+}
+
+.title_page p {
+    font-size: x-large;
+    color: rgb(74, 74, 74);
+}
+
+.insert_emergency form {
+    margin: 10px;
+    padding: 15px;
+
+}
+
+.insert_emergency form label {
+    padding: 10px;
+    font-size: large;
+    font-weight: 500;
+    color: #555;
+}
+
+.insert_emergency form input {
+    width: 200px;
+    padding: 5px;
+    color: #555;
+}
+
+.insert_emergency form select {
+    cursor: pointer;
+    width: 200px;
+    margin-top: 10px;
+    padding: 7px;
+    border: 1px solid gainsboro;
+    border-radius: 8px;
+    color: #555;
+}
+
+.insert_emergency form button {
+    width: 150px;
+    height: 50px;
+    margin: 15px;
+}
+
+.table-responsive {
+    margin: 10px;
+}
+
+.table-responsive thead tr th {
+    text-align: center;
+    font-size: large;
+    color: #555;
+}
+
+.table-responsive tbody tr td {
+    font-weight: 500;
+    color: #555;
+}
+
+.table-responsive form .form-gruop {
+    margin: 10px;
+}
+
+.table-responsive form .form-gruop select {
+    cursor: pointer;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.table-responsive form .form-gruop select option {
+    background-color: #eee;
+    font-weight: 500;
+}
+
+.emergancy_body p {
+    font-weight: 500;
+}
+
+.emergancy_body .card {
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    background-color: rgb(242, 241, 241);
+    border: 0px;
+    transition: 0.5s;
+}
+
+.emergancy_body .card:hover {
+    padding: 20px;
+    box-shadow: 0px 0px 5px #555;
+    background-color: rgb(223, 221, 221);
+
+}
+
+.emergancy_body .card p {
+    font-size: large;
+}
+
+.emergancy_body .card span {
+    font-size: larger;
+    font-weight: 500;
+    color: #212121;
+}
+
+.emergancy_body form .btn {
+    width: 120px;
+    height: 40px;
+    margin: 15px;
+    border-radius: 10px;
+    font-size: large;
+    font-weight: 500;
+    background-color: rgb(23, 78, 124);
+    color: white;
+}
+
+.emergancy_body form .btn:hover {
+    color: white;
+}

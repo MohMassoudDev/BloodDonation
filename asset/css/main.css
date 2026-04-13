@@ -1,0 +1,121 @@
+.nav {
+    display: block;
+}
+
+.head_main {
+    width: 100%;
+    height: max-content;
+    margin-top: 8%;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+@media (max-width: 992px) {
+    .head_main {
+        margin-top: 17%;
+
+    }
+}
+
+.head_main .card {
+    width: auto;
+    height: 170px;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.head_main .card:hover {
+    padding: 28px;
+    box-shadow: 0px 0px 10px #555;
+}
+
+.head_main .card h5 {
+    color: #212121;
+}
+
+.head_main .card h2 {
+    padding-top: 15px;
+    color: white;
+}
+
+.head_main .card hr {
+    color: gray;
+}
+
+.head_main .card_1 {
+    background-color: rgb(80, 247, 119);
+}
+
+.head_main .card_2 {
+    background-color: rgb(78, 169, 249);
+}
+
+.head_main .card_3 {
+    background-color: rgb(248, 94, 94);
+}
+
+.head_main .card_4 {
+    background-color: rgb(245, 228, 77);
+}
+
+.emergancy_body .head_emmergency {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+.emergancy_body .head_emmergency h4 {
+    color: #212121;
+    margin-top: 10px;
+}
+
+.emergancy_body .head_emmergency a {
+    font-size: large;
+    text-decoration: none;
+    color: #212121;
+    margin-top: 15px;
+    transition: 0.3s;
+
+}
+
+.emergancy_body .head_emmergency a:hover {
+    font-size: larger;
+    font-weight: 500;
+}
+
+
+
+.emergancy_body h4 {
+    margin-bottom: 10px;
+}
+
+.emergancy_body p {
+    font-weight: 500;
+}
+
+.emergancy_body .card {
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    background-color: rgb(242, 241, 241);
+    border: 0px;
+    transition: 0.5s;
+}
+
+.emergancy_body .card:hover {
+    padding: 20px;
+    box-shadow: 0px 0px 5px #555;
+    background-color: rgb(223, 221, 221);
+
+}
+
+.emergancy_body .card p {
+    font-size: large;
+}
+
+.emergancy_body .card span {
+    font-size: larger;
+    font-weight: 500;
+    color: #212121;
+}

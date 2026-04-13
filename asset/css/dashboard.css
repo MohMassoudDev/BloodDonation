@@ -1,0 +1,11 @@
+.navbar {
+    margin-top: 10px;
+    margin-bottom: 40px;
+    width: auto;
+    height: 60px;
+    background-color: rgb(23 78 124);
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius:15px ;
+}
+
+

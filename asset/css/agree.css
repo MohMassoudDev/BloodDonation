@@ -1,0 +1,43 @@
+.head-agree {
+    margin-top: 15%;
+    padding: 20px;
+    background-color: rgb(119, 118, 118);
+}
+
+.head-agree h3 {
+    text-align: center;
+    color:white;
+}
+
+@media (min-width:500px) {
+    .head-agree {
+        margin-top: 7%;
+    }
+
+}
+
+
+@media (max-width:1080px) {
+    .head-agree {
+        margin-top: 6%;
+    }
+
+}
+
+.agree_body {
+    margin-top: 10px;
+}
+
+h3 {
+    color: gray;
+}
+
+li {
+    font-size: large;
+    font-weight: 500;
+}
+
+.resource ul {
+    list-style: none;
+    font-weight: 500;
+}

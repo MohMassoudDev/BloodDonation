@@ -1,0 +1,78 @@
+
+.form-control {
+    margin: 10px;
+    width: 200px;
+}
+
+.names .input_name {
+    width: 200px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+}
+
+select {
+    margin: 10px;
+}
+
+.register_form h5 {
+    margin-left: 10px;
+}
+
+.register_form .link_aount {
+    width: 70px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 15px;
+}
+
+.register_form .link_acount .login_link {
+    text-decoration: none;
+    color: #333;
+    font-size: large;
+    font-weight: 500;
+}
+
+.register_form .login_link:hover {
+    font-weight: 600;
+    border-bottom: 1px solid #333;
+}
+
+form .input_register {
+    width: 200px;
+}
+
+form .form-group {
+    width: 200px;
+    padding: 5px;
+    margin: 10px;
+    cursor: pointer;
+    border: 1px solid gray;
+    border-radius: 5px;
+    color: #333;
+}
+
+.agree_check {
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+
+.input_check {
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+}
+
+.btn {
+    padding: 0px;
+    width: 120px;
+    height: 50px;
+}
+
+.alerts {
+    justify-content: center;
+    margin-right: 10px;
+    width: 40%;
+}

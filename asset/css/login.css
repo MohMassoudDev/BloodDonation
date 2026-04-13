@@ -1,0 +1,50 @@
+
+.Login_form {
+    width: 50%;
+    padding: 25px;
+    background-color: rgb(238 240 241);
+    border-radius: 20px;
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .Login_form {
+        width: 70%;
+
+    }
+}
+/* 
+.Login_form .check {
+    margin: 10px;
+} */
+
+.Login_form form {
+    display: none;
+}
+
+.Login_form form p {
+    margin: 15px;
+    font-size: large;
+    font-weight: 500;
+}
+
+.Login_form form h2 {
+    position: relative;
+    color: rgb(55, 56, 57);
+    bottom: 10px;
+}
+
+.Login_form form input {
+    width: 90%;
+    margin: 5px;
+}
+
+.Login_form form .btn {
+    width: 120px;
+    height: 50px;
+    font-size: large;
+}
+
+.Login_form form a {
+    padding: 10px;
+}

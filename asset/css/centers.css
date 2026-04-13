@@ -1,0 +1,100 @@
+.title_page {
+    margin-top: 10%;
+}
+
+@media (max-width: 768px) {
+ 
+    .title_page {
+        margin-top: 15%;
+    }
+
+}
+
+@media (max-width: 425px) {
+ 
+    .title_page {
+        margin-top: 20%;
+    }
+
+}
+
+.title_page p {
+    font-size: x-large;
+    color: rgb(74, 74, 74);
+}
+
+.regions form {
+    display: inline;
+    padding: 10px;
+}
+
+.regions form .list-group {
+    padding: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    cursor: pointer;
+    width: 200px;
+    font-weight: 500;
+    border-radius: 10px;
+    background-color: rgb(23, 78, 124);
+    color: white;
+}
+
+.regions form select option {
+    cursor: pointer;
+    font-weight: 500;
+}
+
+
+.regions form button {
+    width: 150px;
+    height: 50px;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: large;
+    font-weight: 500;
+    background-color: rgb(23, 78, 124);
+    color: white;
+}
+
+.regions form button:hover {
+    color: white;
+    box-shadow: 0px 0px 5px rgb(161, 161, 161);
+}
+
+.centers {
+    padding: 15px;
+}
+
+.centers .card {
+    height: max-content;
+    margin: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 0px;
+    border-radius: 12px;
+    background-color: rgb(209, 209, 209);
+    transition: 0.5s;
+}
+
+.centers .card:hover {
+    padding: 20px;
+    background-color: rgb(165, 165, 165);
+    box-shadow: 0px 0px 5px #333;
+}
+
+.centers .card span {
+    padding-bottom: 3px;
+    font-size: large;
+    font-weight: 500;
+}
+
+.centers .card h4 {
+    padding-bottom: 3px;
+}
+
+.centers .card h6 {
+    padding-top: 2px;
+    padding-right: 10px;
+}

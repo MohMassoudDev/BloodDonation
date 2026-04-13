@@ -1,0 +1,76 @@
+.title_page {
+    display: block;
+    margin-top: 10%;
+}
+
+@media (max-width: 768px) {
+ 
+    .title_page {
+        margin-top: 15%;
+    }
+
+}
+
+@media (max-width: 425px) {
+ 
+    .title_page {
+        margin-top: 20%;
+    }
+
+}
+
+.title_page p {
+    font-size: x-large;
+    color: rgb(58, 58, 58);
+}
+
+.title_page p a {
+    text-decoration: none;
+}
+
+.profile {
+    display: inline;
+    padding: 15px;
+    margin: 15px;
+
+}
+
+.profile h5 {
+    color: rgb(58, 58, 58);
+}
+
+.profile h6 {
+    margin: 10px;
+    padding: 10px;
+    color: #121212;
+    border: 1px solid #eee;
+    border-radius: 5px;
+}
+
+.profile span {
+    margin: 10px;
+    font-size: x-large;
+    font-weight: 500;
+    color: rgb(23 78 124);
+}
+
+.blood_description {
+    margin: 10px;
+    padding: 10px;
+}
+
+.blood_description .p_title {
+    width: max-content;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(23 78 124);
+    font-size: larger;
+    font-weight: 500;
+    color: white;
+}
+
+.blood_description .p_text {
+    font-size: large;
+    font-weight: 500;
+    color: #121212;
+}
